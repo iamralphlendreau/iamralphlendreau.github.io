@@ -1,0 +1,12 @@
+title: Ralph Lendreau
+email: iamralphlendreau@gmail.com
+description: >-
+  I am Ralph Lendreau.
+baseurl: ""
+url: ""
+github_username: iamralphlendreau
+plugins:
+  - jekyll-feed
+exclude:
+  - Gemfile
+  - Gemfile.lock
